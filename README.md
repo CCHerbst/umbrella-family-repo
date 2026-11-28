@@ -12,7 +12,7 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 | | |
 | :--- | :--- |
-| Current release | **Beta 24** · `6.8.01+family.24` |
+| Current release | **Beta 25** · `6.8.01+family.25` |
 | Supported Kodi version | **Kodi 21 Omega** — including 21.1 and 21.3 on Fire TV |
 | Update channel | Public beta |
 | Add-on name in Kodi | **Umbrella Family** |
@@ -20,10 +20,12 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 **Experimental, not a child-safety guarantee.** Filter coverage, editions, timing, seeking, and subtitle accuracy vary. An adult should review each title and source before children watch. Recent availability, timing, subtitle-download and audit features still need FireStick validation; credentialed OpenSubtitles downloading has not yet been live-tested. Do not rely on this beta for unattended viewing.
 
-### Highlights in beta 24
+### Highlights in beta 25
 
-- **Dedicated `SETTINGS : Family` section:** all Family Filters settings now live in their own top-level **Family** settings category organized into 5 clean groups (*Family Filters*, *Filter Sources & Servers*, *Closed Captions & Word Silencing*, *Timing & Alignment*, and *Content Categories*), with a direct **SETTINGS : Family** shortcut right at the top of **Tools**. All existing saved settings migrate automatically.
-- **Custom Filter Studio (self-hosted Railway web app + Kodi integration):** build, paste (including Markdown/Excel tables), save, and manage your own skip/mute filter files in standard **MovieContentFilter 1.1.0 (`.mcf`)** format with **age-group versions** (e.g., *Kids 8+*, *Tweens 11+*, *Teens 13+*), **Category** (`nudity`, `sex`, `violence`, `abuse`, `language`, `drugs`, `fear`, `suicide`, `other`), and **5-level Intensity** (`low`, `moderate`, `high`, `very high`, `severe`). Enter your Railway URL in **SETTINGS : Family → Custom Filter Studio server URL** and pull your saved filters directly into Umbrella Family with full timing, offset, padding, and Parent Audit support.
+- **Human-readable `Review family filters` (`HH:MM:SS` + scene notes):** pre-playback filter review now displays clear `HH:MM:SS - HH:MM:SS` timestamps alongside the matching scene descriptions and categories (in addition to sub-second precision) so adults can immediately verify alignment before playback.
+- **CleanCut Studio — AI Content Guides, Hybrid Language Detection & Light/Dark Theme:** our self-hosted Railway web app (**CleanCut Studio**, pulling into Kodi as **CleanCut**) now includes an evidence-grounded staged AI Content Guide generator (OpenRouter + optional TypeSafe AI Jev + optional free TMDB key), 19 controlled categories (13 visual/thematic + 6 language), hybrid dictionary + contextual language disambiguation (separating sincere religious references and homonyms from `Religious Disrespect`, `Profanity`, `Vulgar Language`, `Sexual Language`, `Slurs`, and `Verbal Abuse`), SRT dialogue anchoring, persistent human corrections, safe `.mcf`/CSV/Markdown exports, and a Light/Dark/Auto theme selector.
+- **Dedicated `SETTINGS : Family` section:** all Family Filters settings live in their own top-level **Family** settings category organized into 5 clean groups (*Family Filters*, *Filter Sources & Servers*, *Closed Captions & Word Silencing*, *Timing & Alignment*, and *Content Categories*), with a direct **SETTINGS : Family** shortcut right at the top of **Tools**. All existing saved settings migrate automatically.
+- **CleanCut custom filter files & age-group versions (`.mcf`):** build, paste (including Markdown/Excel tables), save, and manage your own skip/mute filter files in standard **MovieContentFilter 1.1.0 (`.mcf`)** format with **age-group versions** (e.g., *Kids 8+*, *Tweens 11+*, *Teens 13+*), multi-category tags, and intensity levels. Enter your Railway URL in **SETTINGS : Family → CleanCut Studio server URL** and pull your saved CleanCut versions directly into Umbrella Family with full timing, offset, padding, and Parent Audit support.
 - **Zero-account Auto-CC word filter (works out of the box on Mac & Fire TV):** choose **Auto-CC word filter** on any movie or TV episode (MKV or MP4) with **no API key, no login, and no file picker required**. Automatically tries embedded MP4/MKV text CC first, then uses zero-account public OpenSubtitles caption search ranked by binary stream hash (`[HASH MATCH]`), detected stream FPS, and local release similarity (never sending stream URLs or filenames), downloads the SRT, and loads a sanitized CC track that blanks or `****`-masks blocked words before playback. (Authenticated personal OpenSubtitles credentials remain supported if configured.)
 - **Return to Filters menu on failures & back-outs:** if a chosen filter option fails or you press Back/Cancel inside a provider, file picker, or review dialog, Umbrella Family returns cleanly to the **Umbrella Family - Filters (beta)** screen so you can pick another option immediately instead of losing your selected source. Cancelling timing adjustments returns directly to the Review screen; pressing Back on the main Filters screen still cancels playback safely.
 - **Tier 3 audio alignment (Speech-VAD & acoustic fingerprinting):** sync subtitles directly against the stream's spoken audio (auto-detecting intro offsets and PAL/24p drift with zero reference database), or capture non-reversible spectral constellation fingerprints for a verified filter to align future recordings/rips automatically. Uses local `ffmpeg` on macOS/Linux/Windows or the included zero-dependency LAN/Docker companion server (`scripts/family_align_server.py`) for Fire TV Stick.
@@ -89,9 +91,9 @@ Family Filters is **off by default**. Enable it under **Settings → Playback �
 ## Downloads & verification
 
 - **Recommended:** [Repository installer](https://ccherbst.github.io/umbrella-family-repo/repository.umbrellafamily-1.0.0.zip) — install once for Kodi-managed updates.
-- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.24.zip) — does not install the update repository.
+- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.25.zip) — does not install the update repository.
 - [SHA-256 checksums](https://ccherbst.github.io/umbrella-family-repo/SHA256SUMS)
-- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.24-source.zip) — includes source, build tooling, tests, and notices.
+- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.25-source.zip) — includes source, build tooling, tests, and notices.
 - [License](https://ccherbst.github.io/umbrella-family-repo/LICENSE.txt)
 
 This is a **public distribution repository**, not an unpacked application source tree. It contains installable ZIPs, update metadata, documentation, and presentation assets. Kodi add-ons are Python-based, so application code necessarily exists inside the installable ZIP. The matching source archive is provided with the GPL license notices.

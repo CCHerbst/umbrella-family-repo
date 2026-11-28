@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addons><addon id="plugin.video.umbrellafamily" name="Umbrella Family" provider-name="Umbrella / Umbrella Family contributors" version="6.8.01+family.24">
+<addons><addon id="plugin.video.umbrellafamily" name="Umbrella Family" provider-name="Umbrella / Umbrella Family contributors" version="6.8.01+family.25">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
@@ -256,13 +256,13 @@
 	<extension point="xbmc.python.module" library="resources/lib/" />
 	<extension point="xbmc.addon.metadata">
 		<reuselanguageinvoker>true</reuselanguageinvoker>
-		<summary lang="en">Umbrella Family - beta 24. Experimental filtering; not a child-safety guarantee.</summary>
+		<summary lang="en">Umbrella Family - beta 25. Experimental filtering; not a child-safety guarantee.</summary>
 		<description lang="en">Independent Umbrella fork with optional scene skipping, subtitle-based word silencing, and Parent Audit. Kodi 21 beta channel. Adult review is required; filter coverage and timing vary by source. Not affiliated with Kodi or the original Umbrella maintainers.</description>
 		<platform>all</platform>
 		<license>GNU GENERAL PUBLIC LICENSE. Version 3, 29 June 2007</license>
 		<forum />
 		<website>https://ccherbst.github.io/umbrella-family-repo/</website>
-		<source>https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.24-source.zip</source>
+		<source>https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.25-source.zip</source>
 		<disclaimer lang="en">The author of this addon does not host any of the content which is found and have no affiliation with any of the content providers. This addon simply searches websites for content. Use at your own risk!</disclaimer>
 		<assets>
 			<icon>icon.png</icon>
@@ -271,7 +271,7 @@
 			<screenshot>resources/screenshots/screenshot002.jpg</screenshot>
 			<screenshot>resources/screenshots/screenshot003.jpg</screenshot>
 		</assets>
-		<news>Beta 24: promoted all Family Filters settings into a dedicated top-level Family settings category with 5 organized sections (Family Filters, Filter Sources &amp; Servers, Closed Captions &amp; Word Silencing, Timing &amp; Alignment, Content Categories) plus a direct SETTINGS : Family shortcut at the top of Tools (preserving all existing saved values and upstream settings shortcuts). Retains Custom Filter Studio integration, zero-account Auto-CC, return-to-Filters-menu error handling, and Tier 1-3 alignment.</news>
+		<news>Beta 25: upgraded the pre-playback Review family filters screen to display human-readable HH:MM:SS time ranges alongside scene descriptions (instead of raw seconds only), and branded our self-hosted filter server as CleanCut / CleanCut Studio — now featuring AI Content Guides (OpenRouter + optional TypeSafe AI Jev + optional free TMDB key), hybrid 6-category language detection with contextual disambiguation, SRT dialogue anchoring, persistent human corrections, and a Light/Dark/Auto theme selector. Retains SETTINGS : Family, zero-account Auto-CC, return-to-Filters-menu error handling, and Tier 1-3 alignment.</news>
 	</extension>
 
 </addon><addon id="repository.umbrellafamily" name="Umbrella Family Repository (Beta)" version="1.0.0" provider-name="Umbrella Family contributors"><extension point="xbmc.addon.repository"><dir minversion="21.0.0" maxversion="21.99.99"><info>https://ccherbst.github.io/umbrella-family-repo/omega/addons.xml</info><checksum>https://ccherbst.github.io/umbrella-family-repo/omega/addons.xml.md5</checksum><datadir>https://ccherbst.github.io/umbrella-family-repo/omega/</datadir><hashes>false</hashes></dir></extension><extension point="xbmc.addon.metadata"><summary>Umbrella Family beta updates for Kodi 21 Omega</summary><description>Install once for future beta updates. Adult review required.</description><platform>all</platform><license>GPL-3.0-or-later</license><website>https://ccherbst.github.io/umbrella-family-repo/</website></extension></addon><addon id="skin.estuary.family" version="4.0.2" name="Estuary Family" provider-name="phil65, Ichabod Fletchman">
