@@ -1,14 +1,14 @@
 {
-  "version": "6.8.01+family.25",
+  "version": "6.8.01+family.26",
   "channel": "beta",
   "kodi": 21,
   "addon_id": "plugin.video.umbrellafamily",
   "repository_id": "repository.umbrellafamily",
   "sha256": {
-    "omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.25.zip": "300e348789ed290651641e2903f524367123f994886bac6417b31e8241175cdf",
+    "omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.26.zip": "732284956a92128e74b8b00a002bba6f1c07d85ecbe031c8c38b2ccf5c540693",
     "omega/repository.umbrellafamily/repository.umbrellafamily-1.0.0.zip": "70a68c51d8b865a27d2c13db64eba7eddd091170cb816ab583ba4795bb57fe63",
     "omega/skin.estuary.family/skin.estuary.family-4.0.2.zip": "cf0c2385e74d7cfdc85670d7c60dcf6bf6c891ddaed411eda1e516b587f06e20",
     "repository.umbrellafamily-1.0.0.zip": "70a68c51d8b865a27d2c13db64eba7eddd091170cb816ab583ba4795bb57fe63",
-    "source/umbrella-family-6.8.01+family.25-source.zip": "2c6183febd76de71be4df42a4756badbd7d7877f55685c175f33e67ff6473396"
+    "source/umbrella-family-6.8.01+family.26-source.zip": "819bd9f83e3769c30f55c0b6391122bfc319f6cc560912a97f345127982365dc"
   }
 }
