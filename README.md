@@ -12,7 +12,7 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 | | |
 | :--- | :--- |
-| Current release | **Beta 20** · `6.8.01+family.20` |
+| Current release | **Beta 21** · `6.8.01+family.21` |
 | Supported Kodi version | **Kodi 21 Omega** — including 21.1 and 21.3 on Fire TV |
 | Update channel | Public beta |
 | Add-on name in Kodi | **Umbrella Family** |
@@ -20,8 +20,9 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 **Experimental, not a child-safety guarantee.** Filter coverage, editions, timing, seeking, and subtitle accuracy vary. An adult should review each title and source before children watch. Recent availability, timing, subtitle-download and audit features still need FireStick validation; credentialed OpenSubtitles downloading has not yet been live-tested. Do not rely on this beta for unattended viewing.
 
-### Highlights in beta 20
+### Highlights in beta 21
 
+- **Return to Filters menu on failures & back-outs:** if a chosen filter option fails (e.g., no CleanStream/VideoSkip entry, no embedded CC, or wrong file) or you press Back/Cancel inside a provider, file picker, or review dialog, Umbrella Family returns cleanly to the **Umbrella Family - Filters (beta)** screen so you can pick another option immediately instead of losing your selected source. Cancelling timing adjustments returns directly to the Review screen; pressing Back on the main Filters screen still cancels playback safely.
 - **Auto-CC word filter & Sanitized CC tracks:** choose **Auto-CC word filter** (or set it as your preferred source) to silence configured words and phrases on **any movie or TV episode**, even when CleanStream and VideoSkip have zero entries. Automatically pulls embedded MP4 `tx3g` closed captions over HTTP Range (pure Python, zero `ffmpeg`), embedded MKV/stream text CC via local `ffmpeg` or the LAN Align Server, or `[HASH MATCH]` OpenSubtitles captions, then pre-builds a clean temporary SRT track so blocked words **never flash on screen** — choose **Blank matched captions** (default) or **Mask blocked words with `****`** while keeping captions readable. (Dialogue-only; silences the whole matched caption phrase and does not filter visual scenes.)
 - **Tier 3 audio alignment (Speech-VAD & acoustic fingerprinting):** sync subtitles directly against the stream's spoken audio (auto-detecting intro offsets and PAL/24p drift with zero reference database), or capture non-reversible spectral constellation fingerprints for a verified filter to align future recordings/rips automatically. Uses local `ffmpeg` on macOS/Linux/Windows or the included zero-dependency LAN/Docker companion server (`scripts/family_align_server.py`) for Fire TV Stick.
 - **Tier 1 & 2 version-agnostic stream probing & dialogue warping:** fast pure-Python HTTP Range probing reads MKV/MP4 duration, framerate, and 64-bit OpenSubtitles file hash before playback (prioritizing `[HASH MATCH]` subtitles and surviving signed URL rotation), plus subtitle-to-subtitle piecewise alignment with explicit extra-footage warnings and letterbox-trimmed ±60s visual alignment.
@@ -86,9 +87,9 @@ Family Filters is **off by default**. Enable it under **Settings → Playback �
 ## Downloads & verification
 
 - **Recommended:** [Repository installer](https://ccherbst.github.io/umbrella-family-repo/repository.umbrellafamily-1.0.0.zip) — install once for Kodi-managed updates.
-- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.20.zip) — does not install the update repository.
+- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.21.zip) — does not install the update repository.
 - [SHA-256 checksums](https://ccherbst.github.io/umbrella-family-repo/SHA256SUMS)
-- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.20-source.zip) — includes source, build tooling, tests, and notices.
+- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.21-source.zip) — includes source, build tooling, tests, and notices.
 - [License](https://ccherbst.github.io/umbrella-family-repo/LICENSE.txt)
 
 This is a **public distribution repository**, not an unpacked application source tree. It contains installable ZIPs, update metadata, documentation, and presentation assets. Kodi add-ons are Python-based, so application code necessarily exists inside the installable ZIP. The matching source archive is provided with the GPL license notices.
