@@ -12,7 +12,7 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 | | |
 | :--- | :--- |
-| Current release | **Beta 16** · `6.8.01+family.16` |
+| Current release | **Beta 17** · `6.8.01+family.17` |
 | Supported Kodi version | **Kodi 21 Omega** — including 21.1 and 21.3 on Fire TV |
 | Update channel | Public beta |
 | Add-on name in Kodi | **Umbrella Family** |
@@ -20,13 +20,13 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 **Experimental, not a child-safety guarantee.** Filter coverage, editions, timing, seeking, and subtitle accuracy vary. An adult should review each title and source before children watch. Recent availability, timing, subtitle-download and audit features still need FireStick validation; credentialed OpenSubtitles downloading has not yet been live-tested. Do not rely on this beta for unattended viewing.
 
-### Highlights in beta 16
+### Highlights in beta 17
 
-- **Refreshed frosted-glass UI & navigation:** redesigned filtered playback dock, Parent Audit overlay, reference-landmark modal, and source-availability pill with native playback progress bars, live clocks, dynamic **FAMILY FILTERS ON** / **FILTERS OFF · UNFILTERED** badges, fixed Parent Audit D-pad UP/DOWN navigation into collapsible **Timing tools**, and cross-skin universal typography.
+- **One-time unfiltered startup option:** when starting a movie or episode with Family Filters enabled (Ask mode), choose **Play without filters (this playback only - UNFILTERED)** and confirm to skip filtering for that single title while keeping Family Filters enabled for future playbacks. Cancelling still aborts playback safely.
+- **Cleaner Inter typography (`Estuary Family` 4.0.2 + overlays):** upgraded the optional **Estuary Family** skin to crisp open-source **Inter** weights (Regular, Medium, SemiBold, Light) without Estuary's thin `lighten` erosion, keeping Noto Sans and Arial selectable in Kodi's Font settings, and enlarged Family overlay controls to crisp `font13` typography with brighter text contrast.
+- **Refreshed frosted-glass UI & navigation:** redesigned filtered playback dock, Parent Audit overlay, reference-landmark modal, and source-availability pill with native playback progress bars, live clocks, dynamic **FAMILY FILTERS ON** / **FILTERS OFF · UNFILTERED** badges, and fixed Parent Audit D-pad UP/DOWN navigation into collapsible **Timing tools**.
 - **Runtime reliability fixes:** fixed reference-landmark/auto-align dialog add-on path lookup, OpenSubtitles client version handling, synchronous settings-cache updates when editing subtitle words or saving timing, and fullscreen progress-dialog cleanup before filter review.
-- **Optional Estuary Family skin (from beta 15):** install **Estuary Family** from the repository's **Look and feel → Skin** section and select it under **Settings → Interface → Skin** to add an umbrella Family Filters icon beside the info button during reviewed playback. Original Estuary remains available.
-- **Guarded live mode switching (from beta 13/14):** disable filtering or enter Parent Audit mid-stream only after explicit unfiltered-playback confirmation, and re-enable the same reviewed filters without restarting the stream. Pending seeks block switching, stale callbacks are ignored, audio/subtitle state is restored, and failed transitions stop playback. Category/timing changes still require restarting through review.
-- **Subtitle word review:** edit the blocked word/phrase list before playback and inspect match counts and mute intervals during review.
+- **Guarded live mode switching & subtitle word review:** disable filtering or enter Parent Audit mid-stream only after explicit unfiltered-playback confirmation, re-enable the same reviewed filters without restarting, and edit blocked words before playback.
 - **Validation:** automated test suite passes across all four Kodi version mirrors with zero deprecation or resource warnings. FireStick layout/remote testing and credentialed OpenSubtitles testing remain required; automated tests are not a safety certification.
 
 ### Also included from beta 11
@@ -87,9 +87,9 @@ Family Filters is **off by default**. Enable it under **Settings → Playback �
 ## Downloads & verification
 
 - **Recommended:** [Repository installer](https://ccherbst.github.io/umbrella-family-repo/repository.umbrellafamily-1.0.0.zip) — install once for Kodi-managed updates.
-- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.16.zip) — does not install the update repository.
+- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.17.zip) — does not install the update repository.
 - [SHA-256 checksums](https://ccherbst.github.io/umbrella-family-repo/SHA256SUMS)
-- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.16-source.zip) — includes source, build tooling, tests, and notices.
+- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.17-source.zip) — includes source, build tooling, tests, and notices.
 - [License](https://ccherbst.github.io/umbrella-family-repo/LICENSE.txt)
 
 This is a **public distribution repository**, not an unpacked application source tree. It contains installable ZIPs, update metadata, documentation, and presentation assets. Kodi add-ons are Python-based, so application code necessarily exists inside the installable ZIP. The matching source archive is provided with the GPL license notices.
