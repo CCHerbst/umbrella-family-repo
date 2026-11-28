@@ -1,0 +1,1 @@
+Beta 34: Improved pure-Python MKV embedded subtitle extractor (RFC 9559 default-English + BCP-47 + direct CueRelativePosition + 4K TrueHD/HEVC cluster scaling) for pinpoint automatic CleanCut alignment across any movie cut; retry auto-align on stale unchecked 0s cache; tight ±0.30s CleanCut mute padding.

@@ -12,7 +12,7 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 | | |
 | :--- | :--- |
-| Current release | **Beta 27** · `6.8.01+family.27` |
+| Current release | **Beta 34** · `6.8.01+family.34` |
 | Supported Kodi version | **Kodi 21 Omega** — including 21.1 and 21.3 on Fire TV |
 | Update channel | Public beta |
 | Add-on name in Kodi | **Umbrella Family** |
@@ -20,7 +20,7 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 **Experimental, not a child-safety guarantee.** Filter coverage, editions, timing, seeking, and subtitle accuracy vary. An adult should review each title and source before children watch. Recent availability, timing, subtitle-download and audit features still need FireStick validation; credentialed OpenSubtitles downloading has not yet been live-tested. Do not rely on this beta for unattended viewing.
 
-### Highlights in beta 27
+### Highlights in beta 34
 
 - **Human-readable `Review family filters` (`HH:MM:SS` + scene notes):** pre-playback filter review now displays clear `HH:MM:SS - HH:MM:SS` timestamps alongside the matching scene descriptions and categories (in addition to sub-second precision) so adults can immediately verify alignment before playback.
 - **CleanCut Studio — AI Content Guides, Hybrid Language Detection & Light/Dark Theme:** our self-hosted Railway web app (**CleanCut Studio**, pulling into Kodi as **CleanCut**) now includes an evidence-grounded staged AI Content Guide generator (OpenRouter + optional TypeSafe AI Jev + optional free TMDB key), 19 controlled categories (13 visual/thematic + 6 language), hybrid dictionary + contextual language disambiguation (separating sincere religious references and homonyms from `Religious Disrespect`, `Profanity`, `Vulgar Language`, `Sexual Language`, `Slurs`, and `Verbal Abuse`), SRT dialogue anchoring, persistent human corrections, safe `.mcf`/CSV/Markdown exports, and a Light/Dark/Auto theme selector.
@@ -91,9 +91,9 @@ Family Filters is **off by default**. Enable it under **Settings → Playback �
 ## Downloads & verification
 
 - **Recommended:** [Repository installer](https://ccherbst.github.io/umbrella-family-repo/repository.umbrellafamily-1.0.0.zip) — install once for Kodi-managed updates.
-- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.27.zip) — does not install the update repository.
+- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.34.zip) — does not install the update repository.
 - [SHA-256 checksums](https://ccherbst.github.io/umbrella-family-repo/SHA256SUMS)
-- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.27-source.zip) — includes source, build tooling, tests, and notices.
+- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.34-source.zip) — includes source, build tooling, tests, and notices.
 - [License](https://ccherbst.github.io/umbrella-family-repo/LICENSE.txt)
 
 This is a **public distribution repository**, not an unpacked application source tree. It contains installable ZIPs, update metadata, documentation, and presentation assets. Kodi add-ons are Python-based, so application code necessarily exists inside the installable ZIP. The matching source archive is provided with the GPL license notices.
