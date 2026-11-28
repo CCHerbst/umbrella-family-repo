@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addons><addon id="plugin.video.umbrellafamily" name="Umbrella Family" provider-name="Umbrella / Umbrella Family contributors" version="6.8.01+family.26">
+<addons><addon id="plugin.video.umbrellafamily" name="Umbrella Family" provider-name="Umbrella / Umbrella Family contributors" version="6.8.01+family.27">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
@@ -256,13 +256,13 @@
 	<extension point="xbmc.python.module" library="resources/lib/" />
 	<extension point="xbmc.addon.metadata">
 		<reuselanguageinvoker>true</reuselanguageinvoker>
-		<summary lang="en">Umbrella Family - beta 26. Experimental filtering; not a child-safety guarantee.</summary>
+		<summary lang="en">Umbrella Family - beta 27. Experimental filtering; not a child-safety guarantee.</summary>
 		<description lang="en">Independent Umbrella fork with optional scene skipping, subtitle-based word silencing, and Parent Audit. Kodi 21 beta channel. Adult review is required; filter coverage and timing vary by source. Not affiliated with Kodi or the original Umbrella maintainers.</description>
 		<platform>all</platform>
 		<license>GNU GENERAL PUBLIC LICENSE. Version 3, 29 June 2007</license>
 		<forum />
 		<website>https://ccherbst.github.io/umbrella-family-repo/</website>
-		<source>https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.26-source.zip</source>
+		<source>https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.27-source.zip</source>
 		<disclaimer lang="en">The author of this addon does not host any of the content which is found and have no affiliation with any of the content providers. This addon simply searches websites for content. Use at your own risk!</disclaimer>
 		<assets>
 			<icon>icon.png</icon>
@@ -271,7 +271,7 @@
 			<screenshot>resources/screenshots/screenshot002.jpg</screenshot>
 			<screenshot>resources/screenshots/screenshot003.jpg</screenshot>
 		</assets>
-		<news>Beta 26: added a split-pane CleanCut version picker in Kodi with live category/intensity/scene previews and side-by-side comparison, prioritized CleanCut first in the Kodi provider chooser when saved filters exist (and listed it clearly as not enabled when none are available), fixed the opaque white progress-bar overlay artifact in Kodi playback controls, and shifted Kodi Family overlays to CleanCut deep blue. Pairs with CleanCut Studio multi-configuration profiles (e.g. Kids 8+ and Teens 13+ on one guide), 3-tier edition-aware subtitles, and Light/Dark dual-theme branding.</news>
+		<news>Beta 27: fixed focus and OK/Enter/click selection on the split-pane CleanCut version picker in Kodi, switched the live version preview pane to Window properties for immediate first-frame updates, and deferred video CDN range probing until needed so CleanCut never interferes with rate-limited streams. Retains CleanCut-first provider ordering, fixed deep-blue Kodi overlays, and CleanCut Studio SRT scene timing.</news>
 	</extension>
 
 </addon><addon id="repository.umbrellafamily" name="Umbrella Family Repository (Beta)" version="1.0.0" provider-name="Umbrella Family contributors"><extension point="xbmc.addon.repository"><dir minversion="21.0.0" maxversion="21.99.99"><info>https://ccherbst.github.io/umbrella-family-repo/omega/addons.xml</info><checksum>https://ccherbst.github.io/umbrella-family-repo/omega/addons.xml.md5</checksum><datadir>https://ccherbst.github.io/umbrella-family-repo/omega/</datadir><hashes>false</hashes></dir></extension><extension point="xbmc.addon.metadata"><summary>Umbrella Family beta updates for Kodi 21 Omega</summary><description>Install once for future beta updates. Adult review required.</description><platform>all</platform><license>GPL-3.0-or-later</license><website>https://ccherbst.github.io/umbrella-family-repo/</website></extension></addon><addon id="skin.estuary.family" version="4.0.2" name="Estuary Family" provider-name="phil65, Ichabod Fletchman">
