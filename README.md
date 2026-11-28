@@ -12,7 +12,7 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 | | |
 | :--- | :--- |
-| Current release | **Beta 18** · `6.8.01+family.18` |
+| Current release | **Beta 19** · `6.8.01+family.19` |
 | Supported Kodi version | **Kodi 21 Omega** — including 21.1 and 21.3 on Fire TV |
 | Update channel | Public beta |
 | Add-on name in Kodi | **Umbrella Family** |
@@ -20,12 +20,11 @@ An independent Kodi add-on with optional scene skipping, subtitle-based word sil
 
 **Experimental, not a child-safety guarantee.** Filter coverage, editions, timing, seeking, and subtitle accuracy vary. An adult should review each title and source before children watch. Recent availability, timing, subtitle-download and audit features still need FireStick validation; credentialed OpenSubtitles downloading has not yet been live-tested. Do not rely on this beta for unattended viewing.
 
-### Highlights in beta 18
+### Highlights in beta 19
 
-- **Version-agnostic stream probing & alignment:** fast pure-Python HTTP Range probing reads MKV/MP4 duration, framerate (`23.976` / `24` / `25` fps), and the 64-bit OpenSubtitles file hash before playback — prioritizing `[HASH MATCH]` subtitles, surviving signed debrid URL rotation for remembered timing, and working identically on Fire TV Stick and macOS with zero external binaries.
-- **Subtitle-anchor piecewise alignment & FPS drift conversion:** under **Adjust timing → Timing tools**, align any scene filter (CleanStream, VideoSkip, EDL, MCF) across studio bumpers, PAL 25 fps speedup, broadcast cuts, and Theatrical ↔ Extended editions using matching subtitles — with explicit warnings for any unreviewed extra footage detected in your stream.
-- **Wider, letterbox-aware VideoSkip auto-align:** Parent Audit visual landmark matching automatically crops letterbox/pillarbox bars and expands to a coarse-to-fine ±60s search when a landmark is shifted beyond ±10s.
-- **One-time unfiltered startup option & Inter typography (`Estuary Family` 4.0.2):** choose **Play without filters (this playback only - UNFILTERED)** with confirmation right from the startup menu, and enjoy crisp **Inter** weights across the interface and frosted-glass overlays.
+- **Tier 3 audio alignment (Speech-VAD & acoustic fingerprinting):** sync subtitles directly against the stream's spoken audio (auto-detecting intro offsets and PAL/24p drift with zero reference database), or capture non-reversible spectral constellation fingerprints for a verified filter to align future recordings/rips automatically. Uses local `ffmpeg` on macOS/Linux/Windows or the included zero-dependency LAN/Docker companion server (`scripts/family_align_server.py`) for Fire TV Stick.
+- **Tier 1 & 2 version-agnostic stream probing & dialogue warping:** fast pure-Python HTTP Range probing reads MKV/MP4 duration, framerate, and 64-bit OpenSubtitles file hash before playback (prioritizing `[HASH MATCH]` subtitles and surviving signed URL rotation), plus subtitle-to-subtitle piecewise alignment with explicit extra-footage warnings and letterbox-trimmed ±60s visual alignment.
+- **One-time unfiltered startup & Inter typography (`Estuary Family` 4.0.2):** choose **Play without filters (this playback only - UNFILTERED)** with confirmation right from the startup menu, and enjoy crisp **Inter** weights across the interface and frosted-glass overlays.
 - **Validation:** automated test suite passes across all four Kodi version mirrors with zero deprecation or resource warnings. FireStick layout/remote testing and credentialed OpenSubtitles testing remain required; automated tests are not a safety certification.
 
 ### Also included from beta 11
@@ -86,9 +85,9 @@ Family Filters is **off by default**. Enable it under **Settings → Playback �
 ## Downloads & verification
 
 - **Recommended:** [Repository installer](https://ccherbst.github.io/umbrella-family-repo/repository.umbrellafamily-1.0.0.zip) — install once for Kodi-managed updates.
-- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.18.zip) — does not install the update repository.
+- **Manual fallback:** [Kodi 21 add-on ZIP](https://ccherbst.github.io/umbrella-family-repo/omega/plugin.video.umbrellafamily/plugin.video.umbrellafamily-6.8.01+family.19.zip) — does not install the update repository.
 - [SHA-256 checksums](https://ccherbst.github.io/umbrella-family-repo/SHA256SUMS)
-- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.18-source.zip) — includes source, build tooling, tests, and notices.
+- [Corresponding source ZIP](https://ccherbst.github.io/umbrella-family-repo/source/umbrella-family-6.8.01+family.19-source.zip) — includes source, build tooling, tests, and notices.
 - [License](https://ccherbst.github.io/umbrella-family-repo/LICENSE.txt)
 
 This is a **public distribution repository**, not an unpacked application source tree. It contains installable ZIPs, update metadata, documentation, and presentation assets. Kodi add-ons are Python-based, so application code necessarily exists inside the installable ZIP. The matching source archive is provided with the GPL license notices.
